@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 24-12-2026
+
+- Update earendil-works dev dependencies to 1.11.0 for Pi 1.11.0 runtime compatibility.
+
 ## [0.2.0] - 18-09-2026
 
 ### Added
